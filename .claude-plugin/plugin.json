@@ -1,0 +1,15 @@
+{
+  "name": "independent-review",
+  "description": "Read-only codebase reviewer: analyzes a project across code quality, architecture, performance, security, testing, and documentation, then produces a structured findings report ranked by severity and ROI. Never modifies, refactors, or rewrites the code.",
+  "version": "1.0.0",
+  "author": {
+    "name": "HappypsychoX"
+  },
+  "keywords": [
+    "code-review",
+    "audit",
+    "architecture",
+    "security",
+    "read-only"
+  ]
+}
